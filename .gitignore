@@ -1,0 +1,5 @@
+raw/
+*.csv
+api_keys.env
+secrets/
+venv/
