@@ -1,8 +1,14 @@
 {
   "permissions": {
     "allow": [
-      "Bash(python -c \"import sys; print\\(sum\\(1 for _ in open\\(sys.argv[1], encoding='utf-8'\\)\\)\\)\" support-permissions-519/tickets_report.py)",
-      "Bash(python *)"
+      "Bash(python *)",
+      "PowerShell(python *)"
+    ],
+    "deny": [
+      "Read(./api_keys.env)",
+      "Read(./secrets/**)",
+      "Bash(rm *)",
+      "PowerShell(Remove-Item *)"
     ]
   }
 }
