@@ -3,4 +3,4 @@ raw/
 api_keys.env
 secrets/
 venv/
-claude/settings.local.json
+.claude/settings.local.json
